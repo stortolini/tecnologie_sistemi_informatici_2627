@@ -1,5 +1,6 @@
-# Dati personali studenti (non committare)
+# Strumenti Prof. (non committare)
 costanti.py
+genera_gruppi_film.py
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

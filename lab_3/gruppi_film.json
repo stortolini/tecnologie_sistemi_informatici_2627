@@ -1,0 +1,1644 @@
+{
+  "seed": 42,
+  "film_per_gruppo": 5,
+  "gruppi": [
+    {
+      "gruppo": 1,
+      "tema": "Western classici",
+      "descrizione": "Pistoleri, duelli e praterie nel Vecchio West americano",
+      "film": [
+        {
+          "_id": "573a1396f29313caabce39e5",
+          "titolo": "Once Upon a Time in the West",
+          "anno": 1968,
+          "generi": [
+            "Western"
+          ]
+        },
+        {
+          "_id": "573a1393f29313caabcde0f0",
+          "titolo": "Yellow Sky",
+          "anno": 1948,
+          "generi": [
+            "Crime",
+            "Western"
+          ]
+        },
+        {
+          "_id": "573a1391f29313caabcd7e6e",
+          "titolo": "Clash of the Wolves",
+          "anno": 1925,
+          "generi": [
+            "Adventure",
+            "Romance",
+            "Western"
+          ]
+        },
+        {
+          "_id": "573a1396f29313caabce4562",
+          "titolo": "The Hired Hand",
+          "anno": 1971,
+          "generi": [
+            "Drama",
+            "Western"
+          ]
+        },
+        {
+          "_id": "573a1394f29313caabce081e",
+          "titolo": "The Tall T",
+          "anno": 1957,
+          "generi": [
+            "Thriller",
+            "Western"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 2,
+      "tema": "Western moderno",
+      "descrizione": "Il western reinterpretato dal cinema contemporaneo",
+      "film": [
+        {
+          "_id": "573a1399f29313caabced644",
+          "titolo": "Unforgiven",
+          "anno": 1992,
+          "generi": [
+            "Western"
+          ]
+        },
+        {
+          "_id": "573a1399f29313caabcec46d",
+          "titolo": "Young Guns II",
+          "anno": 1990,
+          "generi": [
+            "Western"
+          ]
+        },
+        {
+          "_id": "573a1397f29313caabce8014",
+          "titolo": "Buddy Goes West",
+          "anno": 1981,
+          "generi": [
+            "Comedy",
+            "Western"
+          ]
+        },
+        {
+          "_id": "573a13caf29313caabd7c3d2",
+          "titolo": "Six Shooters",
+          "anno": 2010,
+          "generi": [
+            "Action",
+            "Drama",
+            "Western"
+          ]
+        },
+        {
+          "_id": "573a1397f29313caabce7bba",
+          "titolo": "Urban Cowboy",
+          "anno": 1980,
+          "generi": [
+            "Drama",
+            "Romance",
+            "Western"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 3,
+      "tema": "Film Noir & Crimine d'epoca",
+      "descrizione": "Atmosfere cupe, detective e femmes fatales anni '40-'50",
+      "film": [
+        {
+          "_id": "573a1394f29313caabcdfc33",
+          "titolo": "The Desperate Hours",
+          "anno": 1955,
+          "generi": [
+            "Crime",
+            "Drama",
+            "Film-Noir"
+          ]
+        },
+        {
+          "_id": "573a1393f29313caabcdd05d",
+          "titolo": "The Curse of the Cat People",
+          "anno": 1944,
+          "generi": [
+            "Drama",
+            "Film-Noir"
+          ]
+        },
+        {
+          "_id": "573a1394f29313caabce0cff",
+          "titolo": "Touch of Evil",
+          "anno": 1958,
+          "generi": [
+            "Crime",
+            "Film-Noir",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a1394f29313caabcde80c",
+          "titolo": "No Way Out",
+          "anno": 1950,
+          "generi": [
+            "Crime",
+            "Drama",
+            "Film-Noir"
+          ]
+        },
+        {
+          "_id": "573a1392f29313caabcdb4d5",
+          "titolo": "They Won't Forget",
+          "anno": 1937,
+          "generi": [
+            "Drama",
+            "Film-Noir",
+            "Mystery"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 4,
+      "tema": "Fantascienza anni '50-'60",
+      "descrizione": "Alieni, razzi e paure atomiche nella prima fantascienza",
+      "film": [
+        {
+          "_id": "573a1394f29313caabcdeaa3",
+          "titolo": "The Day the Earth Stood Still",
+          "anno": 1951,
+          "generi": [
+            "Sci-Fi"
+          ]
+        },
+        {
+          "_id": "573a1394f29313caabcdf376",
+          "titolo": "Duck Dodgers in the 24èth Century",
+          "anno": 1953,
+          "generi": [
+            "Family",
+            "Sci-Fi",
+            "Animation"
+          ]
+        },
+        {
+          "_id": "573a1394f29313caabce018e",
+          "titolo": "Invasion of the Body Snatchers",
+          "anno": 1956,
+          "generi": [
+            "Horror",
+            "Sci-Fi"
+          ]
+        },
+        {
+          "_id": "573a1394f29313caabce0632",
+          "titolo": "The Incredible Shrinking Man",
+          "anno": 1957,
+          "generi": [
+            "Drama",
+            "Sci-Fi",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a1396f29313caabce3627",
+          "titolo": "Je t'aime je t'aime",
+          "anno": 1968,
+          "generi": [
+            "Drama",
+            "Sci-Fi"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 5,
+      "tema": "Fantascienza anni '70-'80",
+      "descrizione": "L'età d'oro: Star Wars, Blade Runner e distopie iconiche",
+      "film": [
+        {
+          "_id": "573a1398f29313caabce9ea4",
+          "titolo": "Deadly Friend",
+          "anno": 1986,
+          "generi": [
+            "Drama",
+            "Horror",
+            "Sci-Fi"
+          ]
+        },
+        {
+          "_id": "573a1396f29313caabce4844",
+          "titolo": "Willard",
+          "anno": 1971,
+          "generi": [
+            "Horror",
+            "Sci-Fi"
+          ]
+        },
+        {
+          "_id": "573a1398f29313caabce9716",
+          "titolo": "City Limits",
+          "anno": 1984,
+          "generi": [
+            "Sci-Fi",
+            "Action",
+            "Drama"
+          ]
+        },
+        {
+          "_id": "573a1397f29313caabce6eff",
+          "titolo": "Superman",
+          "anno": 1978,
+          "generi": [
+            "Action",
+            "Drama",
+            "Sci-Fi"
+          ]
+        },
+        {
+          "_id": "573a1398f29313caabceaf91",
+          "titolo": "Killer Klowns from Outer Space",
+          "anno": 1988,
+          "generi": [
+            "Comedy",
+            "Horror",
+            "Sci-Fi"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 6,
+      "tema": "Fantascienza anni '90",
+      "descrizione": "Matrix, Contact: il decennio che ha ridefinito il genere",
+      "film": [
+        {
+          "_id": "573a139cf29313caabcf6bbf",
+          "titolo": "Time Chasers",
+          "anno": 1994,
+          "generi": [
+            "Sci-Fi"
+          ]
+        },
+        {
+          "_id": "573a139af29313caabcf091e",
+          "titolo": "Flubber",
+          "anno": 1997,
+          "generi": [
+            "Comedy",
+            "Family",
+            "Sci-Fi"
+          ]
+        },
+        {
+          "_id": "573a1399f29313caabceec0e",
+          "titolo": "Timecop",
+          "anno": 1994,
+          "generi": [
+            "Action",
+            "Crime",
+            "Sci-Fi"
+          ]
+        },
+        {
+          "_id": "573a139af29313caabcf0b1f",
+          "titolo": "Mimic",
+          "anno": 1997,
+          "generi": [
+            "Horror",
+            "Sci-Fi"
+          ]
+        },
+        {
+          "_id": "573a139ff29313caabd00f05",
+          "titolo": "More",
+          "anno": 1998,
+          "generi": [
+            "Sci-Fi",
+            "Short",
+            "Animation"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 7,
+      "tema": "Fantascienza del Duemila",
+      "descrizione": "IA, spazio profondo e futuri distopici nel cinema recente",
+      "film": [
+        {
+          "_id": "573a13b0f29313caabd353f0",
+          "titolo": "Animal",
+          "anno": 2005,
+          "generi": [
+            "Sci-Fi",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a13d5f29313caabd9de43",
+          "titolo": "Synchronicity",
+          "anno": 2015,
+          "generi": [
+            "Mystery",
+            "Sci-Fi",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a13ddf29313caabdb4f43",
+          "titolo": "Man Down",
+          "anno": 2015,
+          "generi": [
+            "Drama",
+            "Sci-Fi",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a139bf29313caabcf43bb",
+          "titolo": "Pitch Black",
+          "anno": 2000,
+          "generi": [
+            "Action",
+            "Horror",
+            "Sci-Fi"
+          ]
+        },
+        {
+          "_id": "573a13d2f29313caabd91d33",
+          "titolo": "Captain America: The Winter Soldier",
+          "anno": 2014,
+          "generi": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 8,
+      "tema": "Horror classico (pre-1970)",
+      "descrizione": "Mostri universali, Hammer Horror e atmosfere gotiche",
+      "film": [
+        {
+          "_id": "573a1396f29313caabce3d74",
+          "titolo": "A Quiet Place in the Country",
+          "anno": 1968,
+          "generi": [
+            "Drama",
+            "Horror"
+          ]
+        },
+        {
+          "_id": "573a1393f29313caabcdcdf5",
+          "titolo": "The Leopard Man",
+          "anno": 1943,
+          "generi": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a1395f29313caabce30a9",
+          "titolo": "Daikaijè kèchèsen: Gamera tai Gyaosu",
+          "anno": 1967,
+          "generi": [
+            "Action",
+            "Adventure",
+            "Horror"
+          ]
+        },
+        {
+          "_id": "573a1394f29313caabcdfa9c",
+          "titolo": "Them!",
+          "anno": 1954,
+          "generi": [
+            "Horror",
+            "Sci-Fi"
+          ]
+        },
+        {
+          "_id": "573a1394f29313caabcdf42f",
+          "titolo": "It Came from Outer Space",
+          "anno": 1953,
+          "generi": [
+            "Horror",
+            "Sci-Fi"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 9,
+      "tema": "Horror anni '70-'80",
+      "descrizione": "Slasher, soprannaturale e il decennio d'oro dello spavento",
+      "film": [
+        {
+          "_id": "573a1397f29313caabce816a",
+          "titolo": "Tattoo",
+          "anno": 1981,
+          "generi": [
+            "Drama",
+            "Horror",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a1397f29313caabce6d4e",
+          "titolo": "The Manitou",
+          "anno": 1978,
+          "generi": [
+            "Horror"
+          ]
+        },
+        {
+          "_id": "573a1397f29313caabce79cc",
+          "titolo": "Motel Hell",
+          "anno": 1980,
+          "generi": [
+            "Comedy",
+            "Horror",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a1397f29313caabce8c25",
+          "titolo": "Nightmares",
+          "anno": 1983,
+          "generi": [
+            "Horror",
+            "Sci-Fi"
+          ]
+        },
+        {
+          "_id": "573a1397f29313caabce6047",
+          "titolo": "Eaten Alive",
+          "anno": 1976,
+          "generi": [
+            "Horror"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 10,
+      "tema": "Horror moderno (2000+)",
+      "descrizione": "Found footage, remake e nuove paure del terzo millennio",
+      "film": [
+        {
+          "_id": "573a13a6f29313caabd1844e",
+          "titolo": "Pulse",
+          "anno": 2001,
+          "generi": [
+            "Horror",
+            "Mystery",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a13bbf29313caabd54901",
+          "titolo": "Eoh-neu-nal-gap-ja-gi D-Day",
+          "anno": 2006,
+          "generi": [
+            "Horror"
+          ]
+        },
+        {
+          "_id": "573a13a6f29313caabd19732",
+          "titolo": "Dracula: Pages from a Virgin's Diary",
+          "anno": 2002,
+          "generi": [
+            "Comedy",
+            "Horror",
+            "Musical"
+          ]
+        },
+        {
+          "_id": "573a13baf29313caabd510a8",
+          "titolo": "Gabriel",
+          "anno": 2007,
+          "generi": [
+            "Action",
+            "Fantasy",
+            "Horror"
+          ]
+        },
+        {
+          "_id": "573a13b9f29313caabd4de5a",
+          "titolo": "The Tattooist",
+          "anno": 2007,
+          "generi": [
+            "Horror",
+            "Thriller"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 11,
+      "tema": "Film di guerra – Prima GM",
+      "descrizione": "Trincee, fango e eroismo nella Grande Guerra",
+      "film": [
+        {
+          "_id": "573a1393f29313caabcdd179",
+          "titolo": "Lifeboat",
+          "anno": 1944,
+          "generi": [
+            "Thriller",
+            "War"
+          ]
+        },
+        {
+          "_id": "573a1391f29313caabcd962d",
+          "titolo": "Dishonored",
+          "anno": 1931,
+          "generi": [
+            "Drama",
+            "Music",
+            "War"
+          ]
+        },
+        {
+          "_id": "573a1393f29313caabcde300",
+          "titolo": "I Was a Male War Bride",
+          "anno": 1949,
+          "generi": [
+            "Comedy",
+            "Romance",
+            "War"
+          ]
+        },
+        {
+          "_id": "573a1393f29313caabcdc030",
+          "titolo": "The Great Dictator",
+          "anno": 1940,
+          "generi": [
+            "Comedy",
+            "Drama",
+            "War"
+          ]
+        },
+        {
+          "_id": "573a1393f29313caabcdd6e5",
+          "titolo": "The Captive Heart",
+          "anno": 1946,
+          "generi": [
+            "War",
+            "Drama"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 12,
+      "tema": "Film di guerra – Seconda GM",
+      "descrizione": "Il conflitto più documentato dal cinema mondiale",
+      "film": [
+        {
+          "_id": "573a1394f29313caabce0202",
+          "titolo": "The Man Who Never Was",
+          "anno": 1956,
+          "generi": [
+            "War",
+            "Drama"
+          ]
+        },
+        {
+          "_id": "573a1397f29313caabce68d4",
+          "titolo": "Soldier of Orange",
+          "anno": 1977,
+          "generi": [
+            "Drama",
+            "Thriller",
+            "War"
+          ]
+        },
+        {
+          "_id": "573a1395f29313caabce294a",
+          "titolo": "Ship of Fools",
+          "anno": 1965,
+          "generi": [
+            "Drama",
+            "Romance",
+            "War"
+          ]
+        },
+        {
+          "_id": "573a13abf29313caabd239d6",
+          "titolo": "The Fifth Day of Peace",
+          "anno": 1970,
+          "generi": [
+            "Drama",
+            "War"
+          ]
+        },
+        {
+          "_id": "573a13a3f29313caabd0cd6d",
+          "titolo": "Marine Battleground",
+          "anno": 1963,
+          "generi": [
+            "Drama",
+            "War"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 13,
+      "tema": "Film di guerra – conflitti moderni",
+      "descrizione": "Vietnam, Golfo e oltre: guerra raccontata senza filtri",
+      "film": [
+        {
+          "_id": "573a13a8f29313caabd1c586",
+          "titolo": "Long Dark Night",
+          "anno": 2004,
+          "generi": [
+            "Drama",
+            "War"
+          ]
+        },
+        {
+          "_id": "573a13bbf29313caabd53e70",
+          "titolo": "The Boy in the Striped Pajamas",
+          "anno": 2008,
+          "generi": [
+            "Drama",
+            "War"
+          ]
+        },
+        {
+          "_id": "573a139af29313caabcf01a7",
+          "titolo": "My Mother's Courage",
+          "anno": 1995,
+          "generi": [
+            "Drama",
+            "War"
+          ]
+        },
+        {
+          "_id": "573a13caf29313caabd7c415",
+          "titolo": "The Flowers of War",
+          "anno": 2011,
+          "generi": [
+            "Drama",
+            "History",
+            "War"
+          ]
+        },
+        {
+          "_id": "573a1398f29313caabcea665",
+          "titolo": "Empire of the Sun",
+          "anno": 1987,
+          "generi": [
+            "Drama",
+            "History",
+            "War"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 14,
+      "tema": "Commedia romantica",
+      "descrizione": "Amori complicati, equivoci e lieto fine assicurato",
+      "film": [
+        {
+          "_id": "573a1394f29313caabce0536",
+          "titolo": "Designing Woman",
+          "anno": 1957,
+          "generi": [
+            "Comedy",
+            "Romance"
+          ]
+        },
+        {
+          "_id": "573a13def29313caabdb7114",
+          "titolo": "Soof",
+          "anno": 2013,
+          "generi": [
+            "Comedy",
+            "Romance"
+          ]
+        },
+        {
+          "_id": "573a139af29313caabcefba9",
+          "titolo": "Love Can Seriously Damage Your Health",
+          "anno": 1996,
+          "generi": [
+            "Comedy",
+            "Romance"
+          ]
+        },
+        {
+          "_id": "573a139cf29313caabcf835b",
+          "titolo": "Never Been Kissed",
+          "anno": 1999,
+          "generi": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ]
+        },
+        {
+          "_id": "573a1395f29313caabce30cb",
+          "titolo": "The Graduate",
+          "anno": 1967,
+          "generi": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 15,
+      "tema": "Dramma romantico",
+      "descrizione": "Passioni intense, addii strazianti e amori impossibili",
+      "film": [
+        {
+          "_id": "573a139cf29313caabcf7b39",
+          "titolo": "All the Pretty Horses",
+          "anno": 2000,
+          "generi": [
+            "Drama",
+            "Romance",
+            "Western"
+          ]
+        },
+        {
+          "_id": "573a1397f29313caabce89c1",
+          "titolo": "Cross Creek",
+          "anno": 1983,
+          "generi": [
+            "Biography",
+            "Drama",
+            "Romance"
+          ]
+        },
+        {
+          "_id": "573a13b4f29313caabd3f42b",
+          "titolo": "Perhaps Love",
+          "anno": 2005,
+          "generi": [
+            "Drama",
+            "Musical",
+            "Romance"
+          ]
+        },
+        {
+          "_id": "573a13a3f29313caabd0eaf3",
+          "titolo": "Juwanna Mann",
+          "anno": 2002,
+          "generi": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ]
+        },
+        {
+          "_id": "573a13c3f29313caabd6b50a",
+          "titolo": "Dev D",
+          "anno": 2009,
+          "generi": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 16,
+      "tema": "Dramma storico & Biopic",
+      "descrizione": "Personaggi reali e grandi eventi ricostruiti sul grande schermo",
+      "film": [
+        {
+          "_id": "573a13d2f29313caabd914ea",
+          "titolo": "Queen of the Desert",
+          "anno": 2015,
+          "generi": [
+            "Biography",
+            "Drama"
+          ]
+        },
+        {
+          "_id": "573a13acf29313caabd26d15",
+          "titolo": "Miracle",
+          "anno": 2004,
+          "generi": [
+            "Biography",
+            "Drama",
+            "History"
+          ]
+        },
+        {
+          "_id": "573a1399f29313caabcedea2",
+          "titolo": "The Positively True Adventures of the Alleged Texas Cheerleader-Murdering Mom",
+          "anno": 1993,
+          "generi": [
+            "Biography",
+            "Comedy",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a13adf29313caabd29c06",
+          "titolo": "Kinsey",
+          "anno": 2004,
+          "generi": [
+            "Biography",
+            "Drama"
+          ]
+        },
+        {
+          "_id": "573a13aaf29313caabd20e61",
+          "titolo": "The Nazis: A Warning from History",
+          "anno": 1997,
+          "generi": [
+            "Documentary",
+            "History",
+            "War"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 17,
+      "tema": "Animazione",
+      "descrizione": "Mondi disegnati per tutte le età, dalla Disney ai film d'autore",
+      "film": [
+        {
+          "_id": "573a139cf29313caabcf654a",
+          "titolo": "Pocahontas II: Journey to a New World",
+          "anno": 1998,
+          "generi": [
+            "Animation",
+            "Adventure",
+            "Drama"
+          ]
+        },
+        {
+          "_id": "573a13d1f29313caabd8e40d",
+          "titolo": "From Up on Poppy Hill",
+          "anno": 2011,
+          "generi": [
+            "Animation",
+            "Drama",
+            "Family"
+          ]
+        },
+        {
+          "_id": "573a13a5f29313caabd13572",
+          "titolo": "Winsor McCay, the Famous Cartoonist of the N.Y. Herald and His Moving Comics",
+          "anno": 1911,
+          "generi": [
+            "Animation",
+            "Short",
+            "Comedy"
+          ]
+        },
+        {
+          "_id": "573a13d5f29313caabd9df17",
+          "titolo": "The Backwater Gospel",
+          "anno": 2011,
+          "generi": [
+            "Animation",
+            "Short",
+            "Horror"
+          ]
+        },
+        {
+          "_id": "573a13d2f29313caabd92284",
+          "titolo": "Megamind: The Button of Doom",
+          "anno": 2011,
+          "generi": [
+            "Animation",
+            "Short",
+            "Comedy"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 18,
+      "tema": "Musical d'oro (pre-1970)",
+      "descrizione": "Canzoni, coreografie e spettacolo nell'Hollywood classica",
+      "film": [
+        {
+          "_id": "573a1392f29313caabcda998",
+          "titolo": "A Night at the Opera",
+          "anno": 1935,
+          "generi": [
+            "Comedy",
+            "Music",
+            "Musical"
+          ]
+        },
+        {
+          "_id": "573a1393f29313caabcdcd7b",
+          "titolo": "Hello Frisco, Hello",
+          "anno": 1943,
+          "generi": [
+            "Comedy",
+            "Musical",
+            "Romance"
+          ]
+        },
+        {
+          "_id": "573a1395f29313caabce2bf1",
+          "titolo": "Frankie and Johnny",
+          "anno": 1966,
+          "generi": [
+            "Comedy",
+            "Musical",
+            "Romance"
+          ]
+        },
+        {
+          "_id": "573a1393f29313caabcde3e5",
+          "titolo": "On the Town",
+          "anno": 1949,
+          "generi": [
+            "Comedy",
+            "Musical",
+            "Romance"
+          ]
+        },
+        {
+          "_id": "573a1393f29313caabcdc8f0",
+          "titolo": "The Hard Way",
+          "anno": 1943,
+          "generi": [
+            "Drama",
+            "Musical",
+            "Romance"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 19,
+      "tema": "Musical moderno",
+      "descrizione": "Grease, Chicago, La La Land: il musical si reinventa",
+      "film": [
+        {
+          "_id": "573a13c8f29313caabd77ab9",
+          "titolo": "Anjaana Anjaani",
+          "anno": 2010,
+          "generi": [
+            "Comedy",
+            "Drama",
+            "Musical"
+          ]
+        },
+        {
+          "_id": "573a13b3f29313caabd3dbb8",
+          "titolo": "Camarèn: When Flamenco Became Legend",
+          "anno": 2005,
+          "generi": [
+            "Biography",
+            "Drama",
+            "Musical"
+          ]
+        },
+        {
+          "_id": "573a13a5f29313caabd14ab0",
+          "titolo": "Mujhse Dosti Karoge!",
+          "anno": 2002,
+          "generi": [
+            "Musical",
+            "Romance",
+            "Drama"
+          ]
+        },
+        {
+          "_id": "573a13a0f29313caabd04c31",
+          "titolo": "The Hole",
+          "anno": 1998,
+          "generi": [
+            "Drama",
+            "Fantasy",
+            "Musical"
+          ]
+        },
+        {
+          "_id": "573a13adf29313caabd298e2",
+          "titolo": "Bride & Prejudice",
+          "anno": 2004,
+          "generi": [
+            "Comedy",
+            "Drama",
+            "Musical"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 20,
+      "tema": "Thriller psicologico",
+      "descrizione": "Tensione mentale, colpi di scena e identità messe in dubbio",
+      "film": [
+        {
+          "_id": "573a13e5f29313caabdc3ddb",
+          "titolo": "The 11th Hour",
+          "anno": 2014,
+          "generi": [
+            "Drama",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a13d6f29313caabda0766",
+          "titolo": "El Nièo",
+          "anno": 2014,
+          "generi": [
+            "Drama",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a13d8f29313caabda668e",
+          "titolo": "The Elevator: Three Minutes Can Change Your Life",
+          "anno": 2013,
+          "generi": [
+            "Drama",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a1399f29313caabcedfa9",
+          "titolo": "Sista dansen",
+          "anno": 1993,
+          "generi": [
+            "Drama",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a13a0f29313caabd05e52",
+          "titolo": "Gangster No. 1",
+          "anno": 2000,
+          "generi": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 21,
+      "tema": "Crime & Gangster",
+      "descrizione": "Mafia, rapine e codici d'onore nel cinema criminale",
+      "film": [
+        {
+          "_id": "573a1396f29313caabce3c4d",
+          "titolo": "Pendulum",
+          "anno": 1969,
+          "generi": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a1399f29313caabced944",
+          "titolo": "Blood In, Blood Out",
+          "anno": 1993,
+          "generi": [
+            "Crime",
+            "Drama"
+          ]
+        },
+        {
+          "_id": "573a139af29313caabcefe72",
+          "titolo": "Faithful",
+          "anno": 1996,
+          "generi": [
+            "Comedy",
+            "Crime",
+            "Drama"
+          ]
+        },
+        {
+          "_id": "573a1399f29313caabceca05",
+          "titolo": "Men of Respect",
+          "anno": 1990,
+          "generi": [
+            "Drama",
+            "Crime",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a1396f29313caabce5499",
+          "titolo": "Chinatown",
+          "anno": 1974,
+          "generi": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 22,
+      "tema": "Crime contemporaneo",
+      "descrizione": "Ladri, detective e codici d'onore nel cinema del Duemila",
+      "film": [
+        {
+          "_id": "573a13aff29313caabd32295",
+          "titolo": "A History of Violence",
+          "anno": 2005,
+          "generi": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a13d3f29313caabd95cc5",
+          "titolo": "Fast & Furious 6",
+          "anno": 2013,
+          "generi": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a13b7f29313caabd4a594",
+          "titolo": "Eastern Promises",
+          "anno": 2007,
+          "generi": [
+            "Crime",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a13e3f29313caabdbf8e8",
+          "titolo": "Wolf at the Door",
+          "anno": 2013,
+          "generi": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ]
+        },
+        {
+          "_id": "573a13caf29313caabd7e1b2",
+          "titolo": "Federal Bank Heist",
+          "anno": 2011,
+          "generi": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 23,
+      "tema": "Fantasy & Magia",
+      "descrizione": "Mondi incantati, draghi e avventure oltre il confine del reale",
+      "film": [
+        {
+          "_id": "573a139bf29313caabcf2d8e",
+          "titolo": "Cinderella",
+          "anno": 1997,
+          "generi": [
+            "Musical",
+            "Romance",
+            "Fantasy"
+          ]
+        },
+        {
+          "_id": "573a13d2f29313caabd92b7a",
+          "titolo": "Snow White",
+          "anno": 2012,
+          "generi": [
+            "Drama",
+            "Fantasy"
+          ]
+        },
+        {
+          "_id": "573a13d9f29313caabda9185",
+          "titolo": "Horsehead",
+          "anno": 2014,
+          "generi": [
+            "Fantasy",
+            "Horror"
+          ]
+        },
+        {
+          "_id": "573a13b3f29313caabd3d2ba",
+          "titolo": "Scott Pilgrim vs. the World",
+          "anno": 2010,
+          "generi": [
+            "Action",
+            "Comedy",
+            "Fantasy"
+          ]
+        },
+        {
+          "_id": "573a13a0f29313caabd05f30",
+          "titolo": "Sèseiji",
+          "anno": 1999,
+          "generi": [
+            "Drama",
+            "Fantasy",
+            "Horror"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 24,
+      "tema": "Avventura classica",
+      "descrizione": "Esploratori, tesori e gesta eroiche nell'avventura d'altri tempi",
+      "film": [
+        {
+          "_id": "573a1394f29313caabcdfd61",
+          "titolo": "Lady and the Tramp",
+          "anno": 1955,
+          "generi": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ]
+        },
+        {
+          "_id": "573a1395f29313caabce27ba",
+          "titolo": "Help!",
+          "anno": 1965,
+          "generi": [
+            "Adventure",
+            "Comedy",
+            "Musical"
+          ]
+        },
+        {
+          "_id": "573a1394f29313caabcdf725",
+          "titolo": "20,000 Leagues Under the Sea",
+          "anno": 1954,
+          "generi": [
+            "Adventure",
+            "Drama",
+            "Family"
+          ]
+        },
+        {
+          "_id": "573a1395f29313caabce2243",
+          "titolo": "Angèlique",
+          "anno": 1964,
+          "generi": [
+            "Adventure",
+            "History",
+            "Romance"
+          ]
+        },
+        {
+          "_id": "573a139df29313caabcfa90b",
+          "titolo": "Message from Space",
+          "anno": 1978,
+          "generi": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 25,
+      "tema": "Avventura moderna & Action",
+      "descrizione": "Adrenalina, inseguimenti e spettacolo nell'azione contemporanea",
+      "film": [
+        {
+          "_id": "573a13b0f29313caabd35746",
+          "titolo": "Spider-Man 3",
+          "anno": 2007,
+          "generi": [
+            "Action",
+            "Adventure"
+          ]
+        },
+        {
+          "_id": "573a13c6f29313caabd736c7",
+          "titolo": "13 Assassins",
+          "anno": 2010,
+          "generi": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ]
+        },
+        {
+          "_id": "573a13c2f29313caabd67e48",
+          "titolo": "Hercules",
+          "anno": 2014,
+          "generi": [
+            "Action",
+            "Adventure"
+          ]
+        },
+        {
+          "_id": "573a13bef29313caabd5af44",
+          "titolo": "G.I. Joe: The Rise of Cobra",
+          "anno": 2009,
+          "generi": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ]
+        },
+        {
+          "_id": "573a13adf29313caabd2b38d",
+          "titolo": "Asambhav",
+          "anno": 2004,
+          "generi": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 26,
+      "tema": "Mistero & Giallo",
+      "descrizione": "Indagini, enigmi irrisolti e rivelazioni sorprendenti",
+      "film": [
+        {
+          "_id": "573a1399f29313caabcee80d",
+          "titolo": "Bloody Weekend",
+          "anno": 1994,
+          "generi": [
+            "Drama",
+            "Thriller",
+            "Mystery"
+          ]
+        },
+        {
+          "_id": "573a13dff29313caabdb77ab",
+          "titolo": "Arrambam",
+          "anno": 2013,
+          "generi": [
+            "Action",
+            "Drama",
+            "Mystery"
+          ]
+        },
+        {
+          "_id": "573a13d8f29313caabda84a9",
+          "titolo": "Wer",
+          "anno": 2013,
+          "generi": [
+            "Action",
+            "Horror",
+            "Mystery"
+          ]
+        },
+        {
+          "_id": "573a1398f29313caabce9c5e",
+          "titolo": "Wetherby",
+          "anno": 1985,
+          "generi": [
+            "Drama",
+            "Mystery"
+          ]
+        },
+        {
+          "_id": "573a1397f29313caabce5fac",
+          "titolo": "The House of the Laughing Windows",
+          "anno": 1976,
+          "generi": [
+            "Horror",
+            "Mystery",
+            "Thriller"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 27,
+      "tema": "Sport & Riscatto",
+      "descrizione": "Atleti contro tutto e tutti: sudore, sacrificio e trionfo",
+      "film": [
+        {
+          "_id": "573a1398f29313caabce8ed7",
+          "titolo": "The First Olympics: Athens 1896",
+          "anno": 1984,
+          "generi": [
+            "Drama",
+            "History",
+            "Sport"
+          ]
+        },
+        {
+          "_id": "573a1399f29313caabcec3d1",
+          "titolo": "Ultrè",
+          "anno": 1991,
+          "generi": [
+            "Drama",
+            "Sport"
+          ]
+        },
+        {
+          "_id": "573a13d6f29313caabda0c37",
+          "titolo": "McFarland, USA",
+          "anno": 2015,
+          "generi": [
+            "Drama",
+            "Sport"
+          ]
+        },
+        {
+          "_id": "573a1399f29313caabced271",
+          "titolo": "Ladybugs",
+          "anno": 1992,
+          "generi": [
+            "Comedy",
+            "Sport"
+          ]
+        },
+        {
+          "_id": "573a13eaf29313caabdcf50c",
+          "titolo": "The Gabby Douglas Story",
+          "anno": 2014,
+          "generi": [
+            "Biography",
+            "Drama",
+            "Sport"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 28,
+      "tema": "Documentario",
+      "descrizione": "Realtà senza filtri: storie vere raccontate con la mdp",
+      "film": [
+        {
+          "_id": "573a13c4f29313caabd6bcf4",
+          "titolo": "Prom Night in Mississippi",
+          "anno": 2009,
+          "generi": [
+            "Documentary"
+          ]
+        },
+        {
+          "_id": "573a13d6f29313caabda10af",
+          "titolo": "Anton Corbijn Inside Out",
+          "anno": 2012,
+          "generi": [
+            "Documentary",
+            "Biography"
+          ]
+        },
+        {
+          "_id": "573a1399f29313caabcedc24",
+          "titolo": "It's All True",
+          "anno": 1993,
+          "generi": [
+            "Documentary"
+          ]
+        },
+        {
+          "_id": "573a13c1f29313caabd64386",
+          "titolo": "I Know a Woman Like That",
+          "anno": 2009,
+          "generi": [
+            "Documentary"
+          ]
+        },
+        {
+          "_id": "573a13c1f29313caabd642ea",
+          "titolo": "Eloquent Nude: The Love and Legacy of Edward Weston & Charis Wilson",
+          "anno": 2007,
+          "generi": [
+            "Documentary",
+            "Biography"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 29,
+      "tema": "Commedia anni '30-'50",
+      "descrizione": "Slapstick, wit britannico e Hollywood classica che fa ridere",
+      "film": [
+        {
+          "_id": "573a1394f29313caabce0090",
+          "titolo": "Crashing Las Vegas",
+          "anno": 1956,
+          "generi": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ]
+        },
+        {
+          "_id": "573a1394f29313caabce0b6f",
+          "titolo": "The Matchmaker",
+          "anno": 1958,
+          "generi": [
+            "Romance",
+            "Comedy"
+          ]
+        },
+        {
+          "_id": "573a1393f29313caabcddbb5",
+          "titolo": "Miracle on 34th Street",
+          "anno": 1947,
+          "generi": [
+            "Comedy",
+            "Drama",
+            "Family"
+          ]
+        },
+        {
+          "_id": "573a1394f29313caabce0bd7",
+          "titolo": "Stolen Desire",
+          "anno": 1958,
+          "generi": [
+            "Comedy"
+          ]
+        },
+        {
+          "_id": "573a1390f29313caabcd50e5",
+          "titolo": "Gertie the Dinosaur",
+          "anno": 1914,
+          "generi": [
+            "Animation",
+            "Short",
+            "Comedy"
+          ]
+        }
+      ]
+    },
+    {
+      "gruppo": 30,
+      "tema": "Commedia anni '60-'90",
+      "descrizione": "Commedie di costume, satira sociale e umorismo generazionale",
+      "film": [
+        {
+          "_id": "573a1397f29313caabce6f77",
+          "titolo": "An Unmarried Woman",
+          "anno": 1978,
+          "generi": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ]
+        },
+        {
+          "_id": "573a139ef29313caabcfc1f1",
+          "titolo": "The Adventures of Sebastian Cole",
+          "anno": 1998,
+          "generi": [
+            "Comedy",
+            "Drama"
+          ]
+        },
+        {
+          "_id": "573a1398f29313caabcebcd7",
+          "titolo": "The Adventures of Ford Fairlane",
+          "anno": 1990,
+          "generi": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ]
+        },
+        {
+          "_id": "573a1399f29313caabcedfcf",
+          "titolo": "Sose halunk meg",
+          "anno": 1993,
+          "generi": [
+            "Comedy",
+            "Drama"
+          ]
+        },
+        {
+          "_id": "573a1397f29313caabce6d74",
+          "titolo": "Movie Movie",
+          "anno": 1978,
+          "generi": [
+            "Comedy",
+            "Musical",
+            "Sport"
+          ]
+        }
+      ]
+    }
+  ]
+}

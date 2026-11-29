@@ -55,14 +55,11 @@ git pull
 
 ---
 
-## 5. Prima di eseguire gli script del Lab 2
+## 5. Prima di eseguire gli script
 
-1. Vai nella cartella `lab_2/`
+1. Vai nella cartella `lab_*/`
 2. Copia `costanti.example.py` e rinominala `costanti.py`
-3. Apri `costanti.py` e compila:
-   - **API_KEY** → la tua chiave da [app.pinecone.io](https://app.pinecone.io)
-   - **NOME** → il tuo nome (es. `"mario"`)
-   - **MIE_FRASI** → le frasi che vuoi caricare
+3. Apri `costanti.py` e compila le costanti richieste
 
 ---
 

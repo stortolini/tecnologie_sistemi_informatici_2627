@@ -1,6 +1,6 @@
 # Strumenti Prof. (non committare)
 costanti.py
-genera_gruppi_film.py
+*_prof.py
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

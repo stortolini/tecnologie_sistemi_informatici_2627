@@ -1,6 +1,4 @@
 {
-  "seed": 42,
-  "film_per_gruppo": 5,
   "gruppi": [
     {
       "gruppo": 1,
